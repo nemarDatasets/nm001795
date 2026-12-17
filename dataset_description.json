@@ -1,0 +1,27 @@
+{
+  "Name": "Data and code for: Neurocomputational Mechanisms Underlying Dynamic Impression Updating in Cooperative Partner Choice",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Xu, Qiang",
+    "Qian, Mengting",
+    "Jiang, Yuman",
+    "Li, Peng"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.24333989"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.24333989",
+      "URL": "https://doi.org/10.5281/zenodo.24333989",
+      "Version": "1.0"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release.",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  ]
+}
