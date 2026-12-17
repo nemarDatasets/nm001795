@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-17T14:57:19+00:00",
+  "generated_at": "2026-12-17T15:18:31+00:00",
   "dataset_id": "nm001795",
   "dataset_title": "Data and code for: Neurocomputational Mechanisms Underlying Dynamic Impression Updating in Cooperative Partner Choice",
   "modality": "eeg",
@@ -205,7 +205,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261217T145714Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261217T151826Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -223,30 +223,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "351655909e9635a8",
+      "cache_root": "d3d1ac9342a4577e",
       "complete": true
     },
-    "generated_at": "2026-12-17T14:57:14+00:00",
-    "invocation_id": "fd22e98d4b7f4db4bef308dcfc872cd0",
+    "generated_at": "2026-12-17T15:18:26+00:00",
+    "invocation_id": "45f466d0091f44d4abbaf1a736b3194a",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00017899274826049805,
-        "overview": 0.000576898455619812,
-        "data_volume": 0.001529097557067871,
-        "study_overview": 0.2649797648191452,
-        "sensor3d": 0.00025369226932525635,
-        "events": 0.004556939005851746,
-        "evoked": 2.726912498474121e-06,
-        "decoding": 1.0281801223754883e-06,
-        "drop_grid": 1.1026859283447266e-06,
-        "encoding": 1.043081283569336e-06,
-        "connectivity": 1.087784767150879e-06,
-        "config": 0.005326122045516968,
-        "runtime": 0.0001223832368850708
+        "verdict": 0.00023183226585388184,
+        "overview": 0.0006523281335830688,
+        "data_volume": 0.0016242116689682007,
+        "study_overview": 0.25850503146648407,
+        "sensor3d": 0.00016020238399505615,
+        "events": 0.0036316663026809692,
+        "evoked": 2.428889274597168e-06,
+        "decoding": 1.1175870895385742e-06,
+        "drop_grid": 1.0579824447631836e-06,
+        "encoding": 9.387731552124023e-07,
+        "connectivity": 1.2516975402832031e-06,
+        "config": 0.004904016852378845,
+        "runtime": 0.0001074373722076416
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -254,7 +254,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-17T14:57:14+00:00",
+      "recorded_at": "2026-12-17T15:18:26+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -262,19 +262,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 0.5090172737836838,
-      "accounted_s": 0.4012364149093628,
-      "overhead_s": 0.10778085887432098,
+      "total_s": 0.6644957959651947,
+      "accounted_s": 0.45996634662151337,
+      "overhead_s": 0.20452944934368134,
       "phases": {
-        "events loading (Study.run)": 0.06304237246513367,
-        "events url map": 0.0030797570943832397,
-        "figures build": 0.0013764053583145142,
-        "verdict": 0.00016772747039794922,
-        "report + figures": 0.3335701525211334
+        "events loading (Study.run)": 0.12210670113563538,
+        "events url map": 0.0059281885623931885,
+        "figures build": 0.0036150068044662476,
+        "verdict": 0.00042276084423065186,
+        "report + figures": 0.3278936892747879
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T145714Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T151826Z_validation.single.html"
   },
   "failures": []
 }
