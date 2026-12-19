@@ -1,3 +1,8 @@
-# Data and code for: Neurocomputational Mechanisms Underlying Dynamic Impression Updating in Cooperative Partner Choice
+# nm001795
 
-BIDS conversion of 10.5281/zenodo.24333988 (eeg, task rest). Source: https://doi.org/10.5281/zenodo.24333989. License: CC-BY-4.0. Contains 2 participant(s), 0.0759 h.
+## Overview
+
+This BIDS dataset contains neurophysiology recordings converted from the upstream source listed in `dataset_description.json`.
+
+- **Participants:** 2
+- **Recordings:** 2

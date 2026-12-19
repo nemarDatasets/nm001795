@@ -1,2 +1,3 @@
-1.0.0 2026-12-17
+1.0.0 2026-12-19
   - Initial BIDS conversion from 10.5281/zenodo.24333988.
+  - Added complete README with exact file counts (2 participants, 2 recordings).
