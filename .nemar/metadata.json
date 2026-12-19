@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data and code for: Neurocomputational Mechanisms Underlying Dynamic Impression Updating in Cooperative Partner Choice",
+  "description": "This BIDS-formatted dataset contains neurophysiology recordings from two participants. It accompanies research on the neurocomputational mechanisms of dynamic impression updating during cooperative partner choice. The data were converted from an upstream Zenodo release and shared with accompanying code.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Xu, Qiang": {
       "orcid": "0000-0001-8778-3957",
@@ -14,6 +18,23 @@
     "Jiang, Yuman": {},
     "Li, Peng": {}
   },
+  "keywords": [
+    {
+      "term": "neurophysiology"
+    },
+    {
+      "term": "impression updating"
+    },
+    {
+      "term": "partner choice"
+    },
+    {
+      "term": "cooperation"
+    },
+    {
+      "term": "computational modeling"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.24333989",
@@ -29,21 +50,13 @@
       "identifier": "https://nemar.org/dataset/nm001795",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.5281/zenodo.24333988",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     }
   ],
-  "title": "Data and code for: Neurocomputational Mechanisms Underlying Dynamic Impression Updating in Cooperative Partner Choice",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "31.37 MB (6 files)"
   ],
@@ -54,25 +67,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "This dataset is a BIDS conversion of EEG recordings released with the study 'Neurocomputational Mechanisms Underlying Dynamic Impression Updating in Cooperative Partner Choice'. It contains resting-state EEG from two participants, totaling about 0.076 hours of data. The original data and code were deposited on Zenodo.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "impression updating"
-    },
-    {
-      "term": "partner choice"
-    },
-    {
-      "term": "cooperation"
-    },
-    {
-      "term": "computational modeling"
-    }
-  ],
-  "source_hash": "8972fd246af28609a2cc20cd3067b2cf8c048eba72caf34f7f13fa70cb75c1ff"
+  "source_hash": "d6a0c97236425398bd7ba981e13c90c833aafd4e0efe53cb65e22f067a85fcbd"
 }
