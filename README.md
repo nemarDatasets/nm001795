@@ -33,3 +33,15 @@ The Zenodo record states
 ## Earlier conversion
 
 The sourcedata/legacy folder preserves both obsolete exports and their superseded report. Their sizes correspond to the complete 45-person ERP array and 46-person regression array, respectively. The old headers and subject assignments are invalid. Use only the 45 participant folders at the dataset root for analysis.
+
+## File layout
+- , , , , , 
+-  .. : 
+- : , , , 
+- : quarantined legacy  and  BrainVision exports retained for provenance
+
+## File layout
+- dataset_description.json, participants.tsv, participants.json, CHANGES, LICENSE, README.md
+- sub-001/ .. sub-045/: eeg/sub-XXX_task-partnerchoice_{eeg.vhdr,eeg.vmrk,eeg.eeg,eeg.json,channels.tsv,events.tsv}
+- derivatives/neuralreport/: report.html, summary.json, dataset_description.json, README.md
+- sourcedata/legacy/: quarantined legacy sub-01 and sub-02 BrainVision exports retained for provenance

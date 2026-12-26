@@ -74,5 +74,6 @@
     "31.37 MB (6 files)"
   ],
   "methods_description": "EEG was recorded with 64 Brain Products electrodes at 1,000 Hz with FCz as reference. Data were downsampled to 250 Hz, re-referenced to the mastoids, cleaned of ocular components by ICA, filtered at 0.1-30 Hz, and baseline-corrected from -200 to 0 ms before outcome onset. Sixty channels were retained, and the condition averages were stored as eight 251-sample segments per participant in BrainVision format.",
-  "source_hash": "d20dda977efaa64cf83a6fea1ddd59298af98e4dc002719742454558ce236fb1"
+  "source_hash": "d20dda977efaa64cf83a6fea1ddd59298af98e4dc002719742454558ce236fb1",
+  "name": "Data and code for: Neurocomputational Mechanisms Underlying Dynamic Impression Updating in Cooperative Partner Choice"
 }
