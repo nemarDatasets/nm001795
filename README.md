@@ -37,8 +37,8 @@ The sourcedata/legacy folder preserves both obsolete exports and their supersede
 ## File layout
 - , , , , , 
 -  .. : 
-- : , , , 
-- : quarantined legacy  and  BrainVision exports retained for provenance
+- , , , 
+- quarantined legacy  and  BrainVision exports retained for provenance
 
 ## File layout
 - dataset_description.json, participants.tsv, participants.json, CHANGES, LICENSE, README.md
