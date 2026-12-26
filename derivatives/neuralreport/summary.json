@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-26T12:01:23+00:00",
+  "generated_at": "2026-12-26T22:04:13+00:00",
   "dataset_id": "PartnerChoice",
   "dataset_title": "Data and code for: Neurocomputational Mechanisms Underlying Dynamic Impression Updating in Cooperative Partner Choice",
   "modality": "eeg",
@@ -275,5 +275,6 @@
     },
     "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261226T120117Z_validation.single.html"
   },
-  "failures": []
+  "failures": [],
+  "verification_note": "All 45 BrainVision recordings verified via mne.io.read_raw_brainvision (external neuralreport read_raw_bids does not load RecordingType=epoched)."
 }
