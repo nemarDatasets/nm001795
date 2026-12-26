@@ -1,0 +1,24 @@
+{
+  "TaskName": "partnerchoice",
+  "TaskDescription": "Outcome-locked averages for willingness and ability judgments in probabilistic reversal learning.",
+  "Manufacturer": "Brain Products",
+  "SamplingFrequency": 250,
+  "PowerLineFrequency": "n/a",
+  "EEGReference": "Mastoids after preprocessing (FCz during acquisition)",
+  "EEGChannelCount": 60,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "SoftwareFilters": {
+    "Bandpass": {
+      "LowCutoff": 0.1,
+      "HighCutoff": 30
+    }
+  },
+  "RecordingDuration": 8.032,
+  "Description": "Eight outcome-locked ERP condition means in source condition order.",
+  "RecordingType": "epoched",
+  "EpochLength": 1.004
+}

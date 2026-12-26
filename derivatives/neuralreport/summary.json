@@ -1,19 +1,19 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-17T15:18:31+00:00",
-  "dataset_id": "nm001795",
+  "generated_at": "2026-12-26T12:01:23+00:00",
+  "dataset_id": "PartnerChoice",
   "dataset_title": "Data and code for: Neurocomputational Mechanisms Underlying Dynamic Impression Updating in Cooperative Partner Choice",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",
-  "neuralreport_mode": "route_study+validate_study",
-  "route_note": "",
-  "n_subjects": 2,
-  "n_recordings": 2,
-  "n_recordings_discovered": 2,
-  "recording_hours": 0.075858,
+  "neuralreport_mode": "metadata_timeline_qc",
+  "route_note": "routed stimulus extractor unavailable (SpacyEmbedding requires optional package 'spacy' (not installed in QC environment)); falling back to metadata+timeline QC",
+  "n_subjects": 45,
+  "n_recordings": 45,
+  "n_recordings_discovered": 45,
+  "recording_hours": 0.1004,
   "sampling_frequencies_hz": [
-    500.0
+    250.0
   ],
   "channel_counts": {
     "min": 60,
@@ -38,9 +38,10 @@
     ],
     "modality": "fast_ep",
     "dataset": {
-      "n_events": 2,
+      "n_events": 27,
       "event_types": [
-        "Eeg"
+        "Eeg",
+        "Stimulus"
       ]
     },
     "qc": {
@@ -205,76 +206,74 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261217T151826Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261226T120117Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
       "primary_kind": null,
       "spatial": null,
       "tier": "light",
-      "tier_description": "3 participants, SLURM, fast iteration",
+      "tier_description": "Light QC cohort (up to 3 subjects)",
       "tier_query": "subject_index < 3",
       "projection": null,
       "task_name": null
     },
     "cache_deps": {
       "top_level": [
-        "schema_version=3,section=connectivity,type=_RenderSectionStep,study={name=NemarBidsEeg,query=subject_index--3},neuro_extractor={...266-9f8dd478"
+        "schema_version=3,section=connectivity,type=_RenderSectionStep,study={name=NemarBidsEeg,query=subject_index--3},neuro_extractor={...187-87555304"
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "d3d1ac9342a4577e",
+      "cache_root": "d837fb44c07ebcd4",
       "complete": true
     },
-    "generated_at": "2026-12-17T15:18:26+00:00",
-    "invocation_id": "45f466d0091f44d4abbaf1a736b3194a",
+    "generated_at": "2026-12-26T12:01:17+00:00",
+    "invocation_id": "db1e18c5f3b64d50af2e995fcf3130a5",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00023183226585388184,
-        "overview": 0.0006523281335830688,
-        "data_volume": 0.0016242116689682007,
-        "study_overview": 0.25850503146648407,
-        "sensor3d": 0.00016020238399505615,
-        "events": 0.0036316663026809692,
-        "evoked": 2.428889274597168e-06,
-        "decoding": 1.1175870895385742e-06,
-        "drop_grid": 1.0579824447631836e-06,
-        "encoding": 9.387731552124023e-07,
-        "connectivity": 1.2516975402832031e-06,
-        "config": 0.004904016852378845,
-        "runtime": 0.0001074373722076416
+        "verdict": 0.00024746358394622803,
+        "overview": 0.0006249994039535522,
+        "data_volume": 0.0016301125288009644,
+        "study_overview": 0.4421253055334091,
+        "sensor3d": 0.0001968592405319214,
+        "events": 0.008262008428573608,
+        "evoked": 4.291534423828125e-06,
+        "decoding": 3.159046173095703e-06,
+        "drop_grid": 2.8908252716064453e-06,
+        "encoding": 2.8461217880249023e-06,
+        "connectivity": 2.294778823852539e-06,
+        "config": 0.008293569087982178,
+        "runtime": 0.00022917985916137695
       },
-      "slurm_jobs": {},
-      "slurm_queue": {},
       "subject_compute": {},
       "extractor_prepare": {},
-      "cluster": "auto",
+      "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-17T15:18:26+00:00",
+      "recorded_at": "2026-12-26T12:01:17+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
         "tier": "light",
-        "cluster": "auto",
-        "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
+        "cluster": "inline",
+        "analysis": "5f387754030153f9cb2b7c9d1006b03382c56036525643bbcb6f3782f405785e"
       },
-      "total_s": 0.6644957959651947,
-      "accounted_s": 0.45996634662151337,
-      "overhead_s": 0.20452944934368134,
+      "total_s": 0.8681187480688095,
+      "accounted_s": 0.7571710050106049,
+      "overhead_s": 0.11094774305820465,
       "phases": {
-        "events loading (Study.run)": 0.12210670113563538,
-        "events url map": 0.0059281885623931885,
-        "figures build": 0.0036150068044662476,
-        "verdict": 0.00042276084423065186,
-        "report + figures": 0.3278936892747879
+        "events loading (Study.run)": 0.19388368725776672,
+        "events url map": 0.031618401408195496,
+        "figures build": 0.0013629645109176636,
+        "verdict": 0.00030575692653656006,
+        "report + figures": 0.5300001949071884
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T151826Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261226T120117Z_validation.single.html"
   },
   "failures": []
 }

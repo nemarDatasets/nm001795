@@ -1,27 +1,37 @@
 {
   "Name": "Data and code for: Neurocomputational Mechanisms Underlying Dynamic Impression Updating in Cooperative Partner Choice",
-  "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
+  "Version": "1.1.0",
   "Authors": [
     "Xu, Qiang",
     "Qian, Mengting",
     "Jiang, Yuman",
     "Li, Peng"
   ],
-  "ReferencesAndLinks": [
-    "https://doi.org/10.5281/zenodo.24333989"
+  "EthicsApprovals": [
+    "The study was approved by the Ethics Committee of Shenzhen University (SZU_PSY_2024_083); all participants gave written informed consent."
   ],
   "SourceDatasets": [
     {
+      "URL": "https://zenodo.org/records/24333989",
       "DOI": "10.5281/zenodo.24333989",
-      "URL": "https://doi.org/10.5281/zenodo.24333989",
       "Version": "1.0"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release.",
-  "Version": "1.0.0",
-  "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  "GeneratedBy": [
+    {
+      "Name": "Xu et al. ERP analysis",
+      "Description": "Outcome-locked averages after preprocessing and artefact rejection."
+    },
+    {
+      "Name": "Partner choice ERP export",
+      "Description": "Reordered the source condition averages into participant-specific BrainVision segments without changing the values."
+    }
+  ],
+  "HowToAcknowledge": "Please cite Xu, Qian, Jiang and Li, Zenodo release 1.0, https://doi.org/10.5281/zenodo.24333989.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.24333989"
   ]
 }

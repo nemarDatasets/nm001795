@@ -1,0 +1,6 @@
+* annex.largefiles=nothing
+sub-*/eeg/*.eeg annex.largefiles=anything
+derivatives/neuralreport/** annex.largefiles=nothing
+sourcedata/legacy/**/*.eeg annex.largefiles=anything
+sourcedata/legacy/**/*.vhdr annex.largefiles=anything
+sourcedata/legacy/report.html annex.largefiles=anything

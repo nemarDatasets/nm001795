@@ -2,9 +2,9 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data and code for: Neurocomputational Mechanisms Underlying Dynamic Impression Updating in Cooperative Partner Choice",
-  "description": "This BIDS-formatted dataset contains neurophysiology recordings from two participants. It accompanies research on the neurocomputational mechanisms of dynamic impression updating during cooperative partner choice. The data were converted from an upstream Zenodo release and shared with accompanying code.",
+  "description": "Outcome-locked ERP condition averages for 45 university students in a reversal-learning partner choice study. Each participant contributes eight 60-channel averages at 250 Hz. The two superseded exports are retained separately for provenance.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Xu, Qiang": {
       "orcid": "0000-0001-8778-3957",
@@ -56,9 +56,6 @@
   "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
-  ],
-  "sizes": [
-    "31.37 MB (6 files)"
   ],
   "formats": [
     ".eeg",

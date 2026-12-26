@@ -1,0 +1,9 @@
+onset	duration	trial_type
+0.000	1.004	Will_good_confirmed
+1.004	1.004	Will_good_contradicted
+2.008	1.004	Will_bad_confirmed
+3.012	1.004	Will_bad_contradicted
+4.016	1.004	Ability_good_confirmed
+5.020	1.004	Ability_good_contradicted
+6.024	1.004	Ability_bad_confirmed
+7.028	1.004	Ability_bad_contradicted

@@ -1,0 +1,23 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-015_task-partnerchoice_eeg.eeg
+
+[Marker Infos]
+Mk1=New Segment,,1,1,0
+Mk2=Stimulus,Will_good_confirmed,1,251,0
+Mk3=New Segment,,252,1,0
+Mk4=Stimulus,Will_good_contradicted,252,251,0
+Mk5=New Segment,,503,1,0
+Mk6=Stimulus,Will_bad_confirmed,503,251,0
+Mk7=New Segment,,754,1,0
+Mk8=Stimulus,Will_bad_contradicted,754,251,0
+Mk9=New Segment,,1005,1,0
+Mk10=Stimulus,Ability_good_confirmed,1005,251,0
+Mk11=New Segment,,1256,1,0
+Mk12=Stimulus,Ability_good_contradicted,1256,251,0
+Mk13=New Segment,,1507,1,0
+Mk14=Stimulus,Ability_bad_confirmed,1507,251,0
+Mk15=New Segment,,1758,1,0
+Mk16=Stimulus,Ability_bad_contradicted,1758,251,0

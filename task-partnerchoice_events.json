@@ -1,0 +1,16 @@
+{
+  "trial_type": {
+    "Description": "Condition of the average beginning at this segment boundary. Outcome onset follows 0.200 seconds later.",
+    "Levels": {
+      "Will_good_confirmed": "Willingness, positive outcome, prediction confirmed.",
+      "Will_good_contradicted": "Willingness, positive outcome, prediction contradicted.",
+      "Will_bad_confirmed": "Willingness, negative outcome, prediction confirmed.",
+      "Will_bad_contradicted": "Willingness, negative outcome, prediction contradicted.",
+      "Ability_good_confirmed": "Ability, positive outcome, prediction confirmed.",
+      "Ability_good_contradicted": "Ability, positive outcome, prediction contradicted.",
+      "Ability_bad_confirmed": "Ability, negative outcome, prediction confirmed.",
+      "Ability_bad_contradicted": "Ability, negative outcome, prediction contradicted."
+    }
+  },
+  "Description": "Start of each stored condition average, 200 ms before the outcome."
+}
