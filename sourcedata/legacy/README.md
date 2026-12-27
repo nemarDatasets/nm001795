@@ -1,3 +1,0 @@
-# Superseded conversion
-
-These files preserve the two original exports and their quality report for provenance. Their folder names denote file groups only. The task labels, participant assignments, units, channel labels, sample rates and durations in this directory are unreliable. Do not use these files as recordings or include them in subject counts. The first binary has the byte length of the full ERP array, the second that of the regression array. Size alone cannot establish the ordering or scaling of the exported values. The current derivative was generated directly from the Zenodo ERP array.

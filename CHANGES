@@ -1,7 +1,8 @@
 1.1.0	2026-12-26
-  - Rebuilt the derivative from the 45 participant-level ERP averages in Zenodo release 1.0 (10.5281/zenodo.24333989). Preserved the two obsolete exports separately.
+  - Rebuilt the derivative from the 45 participant-level ERP averages in Zenodo release 1.0 (10.5281/zenodo.24333989). Removed the two obsolete exports.
   - Documented task conditions, exclusions, processing, source, consent and ethics approval. Corrected the source citation and scope of the initial entry.
   - Added segment markers and regenerated NeuralReport for the condition averages.
+  - Removed an incomplete second file layout section from the README.
 
 1.0.0	2026-12-19
   - Initial conversion from 10.5281/zenodo.24333989 with a short README. Two aggregate files were incorrectly interpreted as individual resting EEG recordings.
