@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data and code for: Neurocomputational Mechanisms Underlying Dynamic Impression Updating in Cooperative Partner Choice",
-  "description": "This EEG derivative dataset provides outcome-locked event-related potential (ERP) condition averages for 45 university students performing a reversal-learning partner choice task. Participants predicted whether a partner would cooperate or succeed, rated their confidence and then viewed the outcome. The data support research on neurocomputational mechanisms of dynamic impression updating in cooperative partner choice. They are converted from processed measures in a Zenodo release and contain no continuous EEG or single-trial data.",
-  "methods_description": "EEG was recorded with 64 Brain Products electrodes at 1,000 Hz, referenced to FCz. Data were downsampled to 250 Hz, re-referenced to the mastoids, cleaned of ocular components by ICA, filtered at 0.1-30 Hz and baseline-corrected from -200 to 0 ms before outcome onset. Sixty channels were retained, and eight condition means per participant were stored as BrainVision segments of 251 samples each.",
+  "description": "This derivative dataset provides outcome-locked event-related potential (ERP) condition averages from 45 university students who performed two reversal-learning tasks involving cooperative partner choice. Participants predicted whether a partner would cooperate or succeed, rated their confidence, and then saw the outcome. The averages are stored in BIDS/BrainVision format and were converted from a Zenodo release of the original study on dynamic impression updating. No continuous EEG or single-trial data are included.",
+  "methods_description": "EEG was recorded with 64 Brain Products electrodes at 1000 Hz, referenced to FCz. Data were downsampled to 250 Hz, re-referenced to the mastoids, cleaned of ocular components by ICA, filtered at 0.1-30 Hz, and baseline-corrected using -200 to 0 ms. Outcome-locked epochs were averaged per condition, retaining 60 channels in microvolts.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,10 +36,7 @@
       "term": "reversal learning"
     },
     {
-      "term": "Lymphocyte Cooperation",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008211"
+      "term": "cooperation"
     }
   ],
   "related_identifiers": [
