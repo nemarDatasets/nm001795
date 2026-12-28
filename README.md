@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001795-blue)](https://doi.org/10.82901/nemar.nm001795)
+
 # Data and code for: Neurocomputational Mechanisms Underlying Dynamic Impression Updating in Cooperative Partner Choice
 
 This EEG derivative contains outcome-locked event-related potential (ERP) averages for 45 university students. The earlier export labelled two files as 500 Hz resting recordings. The cited release contains no such data and provides no basis for assigning those files to two individuals. The source distributes processed measures, with no continuous EEG or individual EEG trials.
