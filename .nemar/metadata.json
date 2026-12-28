@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data and code for: Neurocomputational Mechanisms Underlying Dynamic Impression Updating in Cooperative Partner Choice",
-  "description": "This derivative dataset provides outcome-locked event-related potential (ERP) condition averages from 45 university students who performed two reversal-learning tasks involving cooperative partner choice. Participants predicted whether a partner would cooperate or succeed, rated their confidence, and then saw the outcome. The averages are stored in BIDS/BrainVision format and were converted from a Zenodo release of the original study on dynamic impression updating. No continuous EEG or single-trial data are included.",
-  "methods_description": "EEG was recorded with 64 Brain Products electrodes at 1000 Hz, referenced to FCz. Data were downsampled to 250 Hz, re-referenced to the mastoids, cleaned of ocular components by ICA, filtered at 0.1-30 Hz, and baseline-corrected using -200 to 0 ms. Outcome-locked epochs were averaged per condition, retaining 60 channels in microvolts.",
+  "description": "This derivative dataset provides outcome-locked event-related potential (ERP) condition averages from 45 university students performing a reversal-learning partner choice task. Participants predicted whether a partner would cooperate or succeed, rated their confidence, and then saw the outcome, which allowed dynamic impression updating to be examined. The averages come from 64-channel EEG, with 60 channels retained, and are stored as BrainVision files in BIDS format.",
+  "methods_description": "EEG was recorded with 64 Brain Products electrodes at 1,000 Hz with FCz as reference. Data were downsampled to 250 Hz, re-referenced to the mastoids, cleaned of ocular components by ICA, filtered at 0.1-30 Hz, and baseline-corrected from -200 to 0 ms before outcome onset. Each participant completed two 144-trial reversal-learning tasks. Condition averages for eight outcome conditions are stored as consecutive 251-sample segments.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -62,7 +62,7 @@
     "eeg"
   ],
   "sizes": [
-    "52.05 MB (51 files)"
+    "20.68 MB (46 files)"
   ],
   "formats": [
     ".eeg",
@@ -73,5 +73,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "6930e145a22cb01f9811520871e93168a48530c380d2eafbb9d9876f358b24a6"
+  "source_hash": "bcbfe57b8dcf897cbbcfd14a7cf19a730e0bf34db479bb5ae28b14fe49eb6ce2"
 }
